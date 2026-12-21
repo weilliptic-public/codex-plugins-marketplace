@@ -1,0 +1,55 @@
+{
+  "name": "weilliptic-codex",
+  "owner": {
+    "name": "Weilliptic",
+    "email": "engg@weilliptic.com"
+  },
+  "metadata": {
+    "description": "Weilliptic AI audit tools for Codex"
+  },
+  "plugins": [
+    {
+      "name": "weilliptic-receipts",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/weilliptic-public/codex-receipts-plugin.git",
+        "ref": "v0.5.2"
+      },
+      "description": "macOS (Apple silicon): audit AI code changes on Weilchain. Records every file edit as a blockchain receipt.",
+      "version": "0.5.2",
+      "author": {
+        "name": "Weilliptic"
+      },
+      "homepage": "https://codensics.weilliptic.ai",
+      "keywords": [
+        "audit",
+        "weilchain",
+        "receipts",
+        "ai-provenance",
+        "codex"
+      ]
+    },
+    {
+      "name": "weilliptic-receipts-windows",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/weilliptic-public/codex-receipts-plugin-windows.git",
+        "ref": "v0.1.1"
+      },
+      "description": "Windows only: audit AI code changes on Weilchain. Records every file edit as a blockchain receipt.",
+      "version": "0.1.1",
+      "author": {
+        "name": "Weilliptic"
+      },
+      "homepage": "https://codensics.weilliptic.ai",
+      "keywords": [
+        "audit",
+        "weilchain",
+        "receipts",
+        "ai-provenance",
+        "codex",
+        "windows"
+      ]
+    }
+  ]
+}
