@@ -50,6 +50,28 @@
         "codex",
         "windows"
       ]
+    },
+    {
+      "name": "weilliptic-receipts-linux",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/weilliptic-public/codex-receipts-plugin-linux.git",
+        "ref": "v0.1.0"
+      },
+      "description": "Linux and WSL (x86_64 and arm64): audit AI code changes on Weilchain. Records every file edit as a blockchain receipt.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Weilliptic"
+      },
+      "homepage": "https://codensics.weilliptic.ai",
+      "keywords": [
+        "audit",
+        "weilchain",
+        "receipts",
+        "ai-provenance",
+        "codex",
+        "linux"
+      ]
     }
   ]
 }
