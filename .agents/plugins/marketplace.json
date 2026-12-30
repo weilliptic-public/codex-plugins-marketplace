@@ -13,10 +13,10 @@
       "source": {
         "source": "url",
         "url": "https://github.com/weilliptic-public/codex-receipts-plugin.git",
-        "ref": "v0.5.2"
+        "ref": "v0.5.3"
       },
-      "description": "macOS (Apple silicon): audit AI code changes on Weilchain. Records every file edit as a blockchain receipt.",
-      "version": "0.5.2",
+      "description": "macOS (Apple silicon): audit AI code changes on Weilchain. Records every file edit as a tamper-evident receipt.",
+      "version": "0.5.3",
       "author": {
         "name": "Weilliptic"
       },
@@ -36,7 +36,7 @@
         "url": "https://github.com/weilliptic-public/codex-receipts-plugin-windows.git",
         "ref": "v0.1.1"
       },
-      "description": "Windows only: audit AI code changes on Weilchain. Records every file edit as a blockchain receipt.",
+      "description": "Windows only: audit AI code changes on Weilchain. Records every file edit as a tamper-evident receipt.",
       "version": "0.1.1",
       "author": {
         "name": "Weilliptic"
@@ -58,7 +58,7 @@
         "url": "https://github.com/weilliptic-public/codex-receipts-plugin-linux.git",
         "ref": "v0.1.0"
       },
-      "description": "Linux and WSL (x86_64 and arm64): audit AI code changes on Weilchain. Records every file edit as a blockchain receipt.",
+      "description": "Linux and WSL (x86_64 and arm64): audit AI code changes on Weilchain. Records every file edit as a tamper-evident receipt.",
       "version": "0.1.0",
       "author": {
         "name": "Weilliptic"
