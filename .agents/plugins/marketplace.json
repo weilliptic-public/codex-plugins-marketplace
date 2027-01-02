@@ -13,10 +13,10 @@
       "source": {
         "source": "url",
         "url": "https://github.com/weilliptic-public/codex-receipts-plugin.git",
-        "ref": "v0.5.3"
+        "ref": "v0.5.4"
       },
       "description": "macOS (Apple silicon): audit AI code changes on Weilchain. Records every file edit as a tamper-evident receipt.",
-      "version": "0.5.3",
+      "version": "0.5.4",
       "author": {
         "name": "Weilliptic"
       },
