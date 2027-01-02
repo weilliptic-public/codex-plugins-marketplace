@@ -56,10 +56,10 @@
       "source": {
         "source": "url",
         "url": "https://github.com/weilliptic-public/codex-receipts-plugin-linux.git",
-        "ref": "v0.1.0"
+        "ref": "v0.1.1"
       },
       "description": "Linux and WSL (x86_64 and arm64): audit AI code changes on Weilchain. Records every file edit as a tamper-evident receipt.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "author": {
         "name": "Weilliptic"
       },
